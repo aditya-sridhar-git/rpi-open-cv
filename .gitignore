@@ -1,0 +1,14 @@
+venv/
+*/venv/
+__pycache__/
+*/__pycache__/
+*.pyc
+.vscode/
+output.jpg
+skill-lab/output.jpg
+skill-lab-2/colorized_output.jpg
+skill-lab-2/models/
+*.onnx
+*.caffemodel
+*.prototxt
+*.npy
